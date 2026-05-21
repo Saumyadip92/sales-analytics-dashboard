@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Customer,Product,Category,Region,Quantity,Sales,Profit
+1001,2024-01-05,Amit,Chair,Furniture,East,2,500,80
+1002,2024-01-07,Riya,Phone,Technology,West,1,1200,250
+1003,2024-01-12,Neha,Table,Furniture,South,1,750,120
+1004,2024-02-02,Rahul,Laptop,Technology,North,1,3500,600
+1005,2024-02-10,Amit,Notebook,Office Supplies,East,5,250,60
+1006,2024-02-15,Sara,Pen,Office Supplies,West,10,100,30
+1007,2024-03-01,Neha,Phone,Technology,South,1,1250,260
+1008,2024-03-05,Vikram,Chair,Furniture,North,3,750,100
+1009,2024-03-12,Riya,Notebook,Office Supplies,West,4,200,50
+1010,2024-03-20,Rahul,Laptop,Technology,East,1,3600,650
