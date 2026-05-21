@@ -6,6 +6,10 @@ This project is an interactive sales analytics dashboard built using Python, Pan
 
 The dashboard analyzes sales data and provides key business insights such as total sales, profit, orders, customers, profit margin, monthly sales trends, category performance, regional sales, and top-selling products.
 
+## Dashboard Preview
+
+![Dashboard Preview](assets/dashboard_screenshot.png)
+
 ## Features
 
 - Interactive sidebar filters for region and category
